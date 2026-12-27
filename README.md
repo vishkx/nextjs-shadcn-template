@@ -4,7 +4,7 @@
 [![npm](https://img.shields.io/npm/v/create-nextjs-shadcn-template)](https://www.npmjs.com/package/create-nextjs-shadcn-template)
 [![License: MIT](https://img.shields.io/github/license/vishkx/nextjs-shadcn-template)](LICENSE)
 
-A Next.js starter with components, light and dark themes, data loading and tests already wired together. See the [live demo](https://nextjs16-shadcn-template.vercel.app).
+A Next.js starter with components, light and dark themes, data loading and tests already wired together.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/start-page-dark.png" />
