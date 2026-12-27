@@ -1,0 +1,39 @@
+{
+  "name": "create-nextjs-shadcn-template",
+  "version": "0.0.0",
+  "description": "Create a Next.js 16 app with shadcn/ui, Tailwind CSS 4, TanStack Query and TypeScript",
+  "type": "module",
+  "bin": {
+    "create-nextjs-shadcn-template": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "nextjs",
+    "nextjs16",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-compiler",
+    "bun",
+    "starter-template",
+    "template"
+  ],
+  "author": "vishkx (https://github.com/vishkx)",
+  "license": "MIT",
+  "homepage": "https://github.com/vishkx/nextjs-shadcn-template#readme",
+  "bugs": {
+    "url": "https://github.com/vishkx/nextjs-shadcn-template/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishkx/nextjs-shadcn-template.git",
+    "directory": "cli"
+  }
+}

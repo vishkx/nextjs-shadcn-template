@@ -1,0 +1,11 @@
+// Demo data for the start page
+const products = [
+  { id: 1, title: "Notebook" },
+  { id: 2, title: "Desk lamp" },
+  { id: 3, title: "Mechanical keyboard" },
+  { id: 4, title: "Coffee mug" },
+];
+
+export function GET() {
+  return Response.json({ products });
+}
